@@ -1,0 +1,275 @@
+%-------------------------
+% Resume of Soumyadeep Biswas
+%-------------------------
+
+\documentclass[a4paper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage[a4paper,left=0.45in,right=0.45in,top=0.35in,bottom=0.3in]{geometry}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{accsupp}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{multicol}
+\usepackage{graphicx}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+
+\RequirePackage{xcolor}
+\RequirePackage{fontawesome}
+
+
+\definecolor{cvblue}{HTML}{0E5484}
+\definecolor{black}{HTML}{130810}
+\definecolor{darkcolor}{HTML}{0F4539}
+\definecolor{cvgreen}{HTML}{3BD80D}
+\definecolor{taggreen}{HTML}{00E278}
+\definecolor{SlateGrey}{HTML}{2E2E2E}
+\definecolor{LightGrey}{HTML}{666666}
+\colorlet{name}{black}
+\colorlet{tagline}{darkcolor}
+\colorlet{heading}{darkcolor}
+\colorlet{headingrule}{cvblue}
+\colorlet{accent}{darkcolor}
+\colorlet{emphasis}{SlateGrey}
+\colorlet{body}{LightGrey}
+
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+% \pagestyle{fancy}
+% \fancyhf{}  % clear all header and footer fields
+% \fancyfoot{}
+% \renewcommand{\headrulewidth}{0pt}
+% \renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+%\addtolength{\oddsidemargin}{-0.7in}
+%\addtolength{\evensidemargin}{-0.6in}
+%\addtolength{\textwidth}{1.38in}
+%\addtolength{\topmargin}{-0.85in}
+%\addtolength{\textheight}{1.5in}
+
+% Vertical centering: with default \topskip(11pt), measured top margin was
+% 10.08pt vs bottom margin 36.0pt (raggedbottom leaves slack only at bottom).
+% Increasing \topskip directly (rather than \vspace, which triggers a
+% baselineskip-vs-topskip regime jump) shifts content down predictably.
+% Target: (10.08+36.0)/2 = 23.04pt each side => add (23.04-10.08)=12.96pt
+%\addtolength{\topskip}{21.9pt}
+
+% Vertical rhythm (all glue is rigid, see below). Calibrated by measuring
+% text-box gaps in the compiled PDF:
+%   section title -> first line of content   = 6.3pt (every section)
+%   last line of a section -> next title     = 8.0pt (every section)
+%   one entry -> the next entry (exp/proj)   = 4.0pt
+%   entry heading -> its first bullet        = 3.3pt
+%   line -> line inside a paragraph          = 3.1pt (baselineskip)
+\newcommand{\sectionGapBefore}{\vspace{-9pt}}
+\newcommand{\sectionGapAfter}{\vspace{-3.69pt}}    % after a list-based section
+\newcommand{\entryGap}{\vspace{5pt}}            % before every entry
+\newcommand{\headingGap}{\vspace{-8pt}}
+\newcommand{\sectionGapAfterNoBullets}{\vspace{-1.80pt}} % after Education (no bullets)
+\newcommand{\projectEntryGap}{\vspace{-0.82pt}}    % between two projects
+\newcommand{\plainSectionStart}{\vspace{6.9pt}}   % SKILLS (plain text) under its title
+\newcommand{\listSectionStart}{\vspace{6.3pt}}    % ACHIEVEMENTS (plain list) under its title
+\newcommand{\plainSectionEnd}{\vspace{-5.68pt}}    % after SKILLS
+
+\urlstyle{same}
+% Rigid vertical glue (no stretch/shrink): every gap is exactly what the macros set
+\setlength{\parskip}{0pt}
+\setlist{partopsep=0pt}
+\titlespacing*{\section}{0pt}{12pt}{0.5pt}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+\vspace{-2pt}\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-2pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+% Icons are drawn from a symbol font whose glyphs extract as junk letters
+% (e.g. "Ó", "R"); give them a blank text layer so ATS parsers read clean text.
+\newcommand{\noText}[1]{\BeginAccSupp{method=hex,unicode,ActualText=0020}#1\EndAccSupp{}}
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+\item\small{
+{#1 \vspace{0pt}}
+}
+}
+
+\newcommand{\classesList}[4]{
+\item\small{
+    {#1 #2 #3 #4 \vspace{0pt}}
+}
+}
+
+\newcommand{\resumeSubheading}[4]{
+\entryGap\item
+\begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+  \textbf{\large#1} & \textbf{\small #2} \\[1.2pt]
+  \textit{\large#3} & \textit{\small #4} \\
+  
+\end{tabular*}\vspace{-3.7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+\item
+\begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+  \textit{\small#1} & \textit{\small #2} \\
+\end{tabular*}\vspace{-9pt}
+}
+
+
+\newcommand{\resumeProjectHeading}[2]{
+\entryGap\item
+\begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+  \small#1 & \textbf{\small #2}\\
+\end{tabular*}\vspace{-12.4pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}, topsep=0pt, itemsep=0pt, parsep=0pt]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{
+\begin{itemize}[leftmargin=0.15in,itemsep=0pt,topsep=0pt,parsep=0pt]
+}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-2pt}}
+
+
+\newcommand\sbullet[1][.5]{\mathbin{\vcenter{\hbox{\scalebox{#1}{$\bullet$}}}}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+{\Huge \scshape Soumyadeep Biswas} \\ \vspace{1.00pt}
+\small \href{tel:+918420822053}{ \raisebox{-0.1\height}{\noText{\faPhone}}\ \underline{+91 8420822053} ~} \href{mailto:soumyadeep184@gmail.com}{\raisebox{-0.1\height}{\noText{\faEnvelope}}\  \underline{soumyadeep184@gmail.com}} ~ 
+\href{https://linkedin.com/in/imsoumya18}{\raisebox{-0.1\height}{\noText{\faLinkedinSquare}}\ \underline{linkedin.com/in/imsoumya18}}  ~
+\href{https://github.com/imsoumya18}{\raisebox{-0.1\height}{\noText{\faGithub}}\ \underline{github.com/imsoumya18}} ~\\
+\end{center}
+
+%-----------EXPERIENCE-----------
+\section{EXPERIENCE}
+\resumeSubHeadingListStart
+
+\resumeSubheading
+  {\href{https://www.qualcomm.com}{Qualcomm}}{Jun 2025 -- Present}
+  {\underline{Machine Learning Engineer}}{Hyderabad}
+  \resumeItemListStart
+    \resumeItem{\small{Owned the system design and deployment of a distributed Python microservices ML infrastructure platform (FastAPI + React) automating model deployment across multi-node Kubernetes clusters, cutting model onboarding \textbf{from 2 weeks to under 1 hour}; debugged and eliminated OOM failures via zero-copy NFS mounting and Git LFS tuning across async Gerrit CI/CD pipelines.}}
+    \resumeItem{\small{Operated large-scale distributed infrastructure on Linux (Docker, Kubernetes, Helm), sustaining high-availability orchestration of \textbf{250+ concurrent ML workflows}; authored design documents and led cross-team code reviews across \textbf{10+ engineering teams}.}}
+  \resumeItemListEnd
+
+\resumeSubheading
+  {\href{https://www.mouritech.com}{MOURI Tech}}{Jun 2024 -- May 2025}
+  {\underline{Technical Consultant - GenAI \& Data Science}}{Bengaluru}
+  \resumeItemListStart
+    \resumeItem{\small{Architected a resume scoring platform on multi-service Azure infrastructure (OpenAI, Cognitive Search, Cosmos DB), boosting recruitment throughput by \textbf{40\%} and eliminating manual review bottlenecks.}}
+    \resumeItem{\small{Engineered an OCR extraction pipeline via FastAPI and OpenAI, deployed on serverless Azure Functions, cutting clinical record processing time by \textbf{80\%}.}}
+    \resumeItem{\small{Built an agentic Text-to-SQL system: an LLM planned and generated SQL from natural language, executed it against enterprise databases and returned results.}}
+  \resumeItemListEnd
+
+\resumeSubheading
+  {\href{https://www.ebiw.com}{EBIW}}{Mar 2024 -- Jun 2024}
+  {\underline{Generative AI Developer}}{Kolkata}
+  \resumeItemListStart
+    \resumeItem{\small{Designed a Generative AI Retrieval-Augmented Generation (RAG) pipeline orchestrating LLM calls over legal context retrieved via ChromaDB, automating complex NLP tasks including entity extraction and contract parsing.}}
+    \resumeItem{\small{Deployed serverless inference microservices via Azure Functions, optimizing scaling performance and decreasing query latency by \textbf{20\%}.}}
+  \resumeItemListEnd
+
+\resumeSubheading
+  {\href{https://www.unify.ai}{Unify AI}}{Aug 2023 -- Mar 2024}
+  {\underline{Machine Learning Engineer}}{Remote}
+  \resumeItemListStart
+    \resumeItem{\small{Designed and implemented cross-framework tensor operations in Python for \href{https://github.com/unifyai/ivy}{Ivy} (\textbf{14.2k+ GitHub stars}), enabling seamless interoperability across PyTorch, TensorFlow, NumPy, SciPy, and scikit-learn.}}
+  \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+\sectionGapAfter
+
+%-----------EDUCATION-----------
+\section{EDUCATION}
+\resumeSubHeadingListStart
+\resumeSubheading
+  {Indian Institute of Engineering Science and Technology (IIEST), Shibpur}{2019 -- 2023}
+  {\small{Bachelor of Technology (B.Tech) in Computer Science \& Technology, \textbf{CGPA: 7.91}}}{}
+\resumeSubHeadingListEnd
+\sectionGapAfterNoBullets
+
+
+%-----------PROJECTS-----------
+\section{PROJECTS}
+\resumeSubHeadingListStart
+\vspace{-0.82pt}
+    \resumeProjectHeading
+      {\href{https://huggingface.co/spaces/imsoumya18/audio_deepfake_detector}{\textbf{\small{\underline{Audio Deepfake Detector}}} \href{https://huggingface.co/spaces/imsoumya18/audio_deepfake_detector}{\raisebox{-0.1\height}{\noText{\faExternalLink}} }} $|$ \small{\underline{PyTorch, FastAPI, Gradio, Hugging Face}}}{Jun 2026}
+      \resumeItemListStart
+        \resumeItem{\small{Built and evaluated two speech countermeasure architectures (LCNN, RawNet2) on ASVspoof 2019; LCNN achieved \textbf{7.07\% EER} vs. the \textbf{8.09\%} published baseline, with score-fusion ensembling across both models.}}
+        \resumeItem{\small{Designed an audio data processing pipeline (protocol parsing, resampling, mel-spectrogram extraction with augmentation) and used Grad-CAM to diagnose a generalization failure on unseen neural-codec attacks (36.8\% EER); deployed via FastAPI + Gradio on Hugging Face Spaces.}}
+      \resumeItemListEnd
+\projectEntryGap
+
+    \resumeProjectHeading
+      {\href{https://huggingface.co/spaces/imsoumya18/yt-chunking}{\textbf{\small{\underline{YouTube Semantic Chunking}}} \href{https://huggingface.co/spaces/imsoumya18/yt-chunking}{\raisebox{-0.1\height}{\noText{\faExternalLink}} }} $|$ \small{\underline{OpenAI Whisper, Hugging Face, Gradio}}}{Jun 2024}
+      \resumeItemListStart
+        \resumeItem{\small{Built a semantic audio segmentation tool using OpenAI Whisper and voice activity detection to extract precise audio-text pairs under 15 seconds, deployed end-to-end via Gradio on Hugging Face Spaces.}}
+      \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+\sectionGapAfter
+
+
+%-----------SKILLS-----------
+\section{SKILLS}
+\plainSectionStart
+\small{\textbf{Languages:} Python, C++, C, TypeScript, SQL \\
+\textbf{ML \& AI:} Machine Learning, Deep Learning, NLP, Speech/Audio ML, Generative AI, LLMs, RAG, AI Agents, Prompt Engineering, LangChain, PyTorch, TensorFlow, scikit-learn, Hugging Face, Whisper, ONNX, Quantization \\
+\textbf{Full Stack \& Cloud:} FastAPI, REST APIs, Microservices, Distributed Systems, Node.js, React.js, HTML/CSS, MongoDB, ChromaDB, Azure (OpenAI, Functions, Cognitive Search, Cosmos DB), AWS, GCP \\
+\textbf{ML Infrastructure \& DevOps:} MLOps, Docker, Kubernetes, Helm, CI/CD, Git, Git LFS, Gerrit, Linux/Unix \\
+\textbf{Engineering Practices:} CI/CD, Unit and Integration Testing, Secure Coding, Code Reviews
+}
+\plainSectionEnd
+
+
+%-----------ACHIEVEMENTS---------------
+\section{ACHIEVEMENTS}
+\listSectionStart
+\begin{itemize}[leftmargin=0.15in,itemsep=0pt,topsep=0pt,parsep=0pt]
+  \item\small{Solved \textbf{450+ data structures and algorithms problems on \href{https://leetcode.com/imsoumya18}{LeetCode}} (graph algorithms, dynamic programming, trees) \& \textbf{180+ on \href{https://auth.geeksforgeeks.org/user/imsoumya18}{GeeksforGeeks}}.}
+  \item\small{Contributed \textbf{4 merged PRs} to \textbf{\href{https://github.com/unifyai/ivy}{Ivy}} (\textbf{14.2k+ stars}) and \textbf{\href{https://github.com/duckduckgo/duckduckgo-privacy-extension}{DuckDuckGo Privacy Extension}} (\textbf{1.5k+ stars}).}
+  \item\small{\textbf{State Rank 223} in NTSE Stage-I (2017) and among \textbf{top 200 scholars} of JBNSTS (2018), West Bengal.}
+\end{itemize}
+
+\end{document}
